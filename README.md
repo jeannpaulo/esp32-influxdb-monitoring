@@ -50,8 +50,9 @@ from(bucket: "temperatura")
 
 _______
 
-  ### 📸 Galeria do Projeto
 
-| Hardware (ESP32 + Sensor) | Montagem na Protoboard | Alerta Recebido (Telegram) |
+### 📸 Galeria do Projeto
+
+| Hardware (ESP32 + Sensor) | Montagem na Protoboard | Alerta (Telegram) |
 | :---: | :---: | :---: |
-| <img src="images/foto_esp32_1.jpg" width="250"> | <img src="images/foto_esp32_2.jpg" width="250"> | <img src="images/print_alerta_telegram.jpg" width="200"> |
+| ![Hardware](images/foto_esp32_1.jpg) | ![Montagem](images/foto_esp32_2.jpg) | ![Alerta](images/print_alerta_telegram.jpg) |
