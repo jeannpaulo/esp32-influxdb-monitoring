@@ -26,7 +26,7 @@ Alerta de Segurança: Notificação automática no Telegram caso a temperatura u
 
 Alerta de Heartbeat: Notificação caso o dispositivo perca conexão por mais de 5 minutos.
 
-![Dashboard_grafana](images/dashboard_grafana.png)
+![Dashboard_grafana](/images/dashboard_grafana.png)
 
 🛠️ Como utilizar
 Firmware: Clone o repositório e configure as credenciais de Wi-Fi e token do InfluxDB no código.
@@ -46,8 +46,9 @@ from(bucket: "temperatura")
   |> filter(fn: (r) => r["_field"] == "valor")
   |> filter(fn: (r) => r["local"] == "cpd")
   |> aggregateWindow(every: v.windowPeriod, fn: last, createEmpty: false)
-  |> yield(name: "temperatura_cpd")
+  |> yield(name: "temperatura_cpd")```
 
+_______
 
   ### 📸 Galeria do Projeto
 
