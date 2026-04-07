@@ -46,9 +46,9 @@ from(bucket: "temperatura")
   |> filter(fn: (r) => r["_field"] == "valor")
   |> filter(fn: (r) => r["local"] == "cpd")
   |> aggregateWindow(every: v.windowPeriod, fn: last, createEmpty: false)
-  |> yield(name: "temperatura_cpd")```
+  |> yield(name: "temperatura_cpd")
+  ``` 
 
-_______
 
 
 ### 📸 Galeria do Projeto
