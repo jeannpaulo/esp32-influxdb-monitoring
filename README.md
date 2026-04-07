@@ -55,4 +55,4 @@ from(bucket: "temperatura")
 
 | Hardware (ESP32 + Sensor) | Montagem na Protoboard | Alerta (Telegram) |
 | :---: | :---: | :---: |
-| ![Hardware](images/foto_esp32_1.jpg) | ![Montagem](images/foto_esp32_2.jpg) | ![Alerta](images/print_alerta_telegram.jpg) |
+| ![Hardware](images/esp32_1.jpeg) | ![Montagem](images/esp32.jpeg) | ![Alerta](images/alerta%20telegram%20temperatura%20alta.jpeg) |
