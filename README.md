@@ -47,3 +47,10 @@ from(bucket: "temperatura")
   |> filter(fn: (r) => r["local"] == "cpd")
   |> aggregateWindow(every: v.windowPeriod, fn: last, createEmpty: false)
   |> yield(name: "temperatura_cpd")
+
+
+  ### 📸 Galeria do Projeto
+
+| Hardware (ESP32 + Sensor) | Montagem na Protoboard | Alerta Recebido (Telegram) |
+| :---: | :---: | :---: |
+| <img src="images/foto_esp32_1.jpg" width="250"> | <img src="images/foto_esp32_2.jpg" width="250"> | <img src="images/print_alerta_telegram.jpg" width="200"> |
